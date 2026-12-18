@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flaky-eval-variance-estimator"
+version = "0.1.0"
+description = "Computes unbiased pass@k (Chen et al.), pass^k consistency, and Wilson score confidence intervals across stochastic multi-trial agent runs"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+flaky-eval-variance-estimator = "flaky_eval_variance_estimator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["flaky_eval_variance_estimator*"]
